@@ -1,35 +1,28 @@
-<h1>Hello, I'm Hieu! <br/><a href="https://www.linkedin.com/in/lehieuhtl/">Psychology Major</a>, <br/><a href="https://github.com/lehieuhtl">Cyber Security Programmer</a>
+# Hi, I'm Hieu 👋
 
-<h2><picture><img src = "https://github.com/0xAbdulKhalid/0xAbdulKhalid/raw/main/assets/mdImages/about_me.gif" width = 50px></picture>Cyber Security Projects:</h2>
+**Psychology × Data × Machine Learning**
 
-- <b>PowerShell</b> <picture><img src = "https://www.winwire.com/wp-content/uploads/2022/03/New_Blogs4_Powershell.jpg" width = 50px></picture>
-  - [Azure SIEM: Failed RDP (Remote Desktop Protocol) Logins Source IP to full GeoData Map Conversion](https://github.com/lehieuhtl/SIEM-Sentinel)
-- <b>PenTesting</b>  <picture><img src = "https://img.wattpad.com/cover/6293391-176-k98524.jpg" width = 50px></picture>
-  - [Reverse Shell using netCat](https://github.com/lehieuhtl/rsnetCat)
-  - [C2 Framework]
-- <b>R / R Studio - Practical Uses</b>
-  - [Anova]
-  - [Stroop Bar Plot]
-<h2> 🤳 Connect with me:</h2>
+I studied Psychology with a focus on data, and I'm building toward work where behavioral science meets AI:
+using machine learning to understand human behavior, and using psychological methods to evaluate AI systems.
 
-[<img align="left" alt="HieuLe | LinkedIn" width="40px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="HieuLe | Instagram" width="40px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
+- 🧠 **Background:** experimental psychology, research design, statistics (ANOVA, t-tests, regression)
+- 🛠️ **Tools:** Python, R, SQL, PsychoPy, Git
+- 🌱 **Currently learning:** scikit-learn, PyTorch, Hugging Face, NLP
+- 🎯 **Interested in:** computational psychology, NLP for mental health, cognitive biases in LLMs
 
+## 🔬 Projects
 
-[instagram]: https://www.instagram.com/hieule.pl/
-[linkedin]: https://linkedin.com/in/lehieuhtl
+### Experiments (PsychoPy / Python)
+- [**DRM False Memory**](https://github.com/lehieuhtl/DRM): the Deese–Roediger–McDermott false-memory paradigm, with 10 encoding/recall word lists
+- [**Framing Effect**](https://github.com/lehieuhtl/Framing): a decision-making experiment on how wording changes choices
 
-<!--
+### Data analysis & visualization (R / Python)
+- [**Age-Specific Cholesterol**](https://github.com/lehieuhtl/agespecificcholesterol): cholesterol levels across age groups and countries, with an R Markdown dashboard
+- [**Stroop Effect**](https://github.com/lehieuhtl/StroopBarPlot): reaction-time analysis and visualization of Stroop interference
+- [**ANOVA**](https://github.com/lehieuhtl/Anova) · [**ANOVA bar plots**](https://github.com/lehieuhtl/AnovaBar) · [**t-tests**](https://github.com/lehieuhtl/ttest): hypothesis testing on SAT score data
 
+### Coming soon
+- Machine-learning projects at the intersection of psychology and AI
 
-
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-lehieuhtl-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lehieuhtl/)
